@@ -67,7 +67,7 @@ When you deploy single landing pages built on modern edge frameworks like Astro,
 
 To see how specialized B2B lead generation architecture operates in practice, look at how custom platforms capture high-value enterprise accounts. 
 
-For instance, our hospitality partner [Boutiq Thailand](https://boutiqthailand.com) needed a dedicated channel to attract global corporate clients, remote engineering teams, and MICE (Meetings, Incentives, Conferences, Exhibitions) organizers. Rather than forcing these high-intent corporate buyers through a standard leisure booking site, we leverage [Offsite Thailand](https://offsitethailand.com)—a purpose-built lead generation engine designed explicitly to capture corporate retreat inquiries.
+For instance, our hospitality partner [Boutiq Thailand](https://boutiqthailand.com) needed a dedicated channel to attract global corporate clients, remote engineering teams, and MICE (Meetings, Incentives, Conferences, Exhibitions) organizers. Rather than forcing these high-intent corporate buyers through a standard leisure booking site, we leverage [Offsite Thailand](https://offsitethailand.com)—a purpose-built lead generation engine designed explicitly to capture corporate retreat inquiries. For a broader regional view of destinations and formats, see this independent [Southeast Asia offsite guide](https://offsiteguide.com).
 
 By decoupling the high-intent enterprise acquisition funnel into a dedicated static architecture, the platform delivers instant edge performance, zero-friction booking forms, and explicit authority signaling tailored for corporate decision-makers.
 
