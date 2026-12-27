@@ -15,3 +15,9 @@ Ran a beach team games session in Patong the other day. It’s a strong format w
 ![Beach team games in Patong](/images/IMG_1168.jpeg)
 
 ![Beach team games session, Patong](/images/IMG_1169.jpeg)
+
+![Beach team games, Patong](/images/IMG_0784.jpeg)
+
+![Beach team games activity, Patong](/images/IMG_0798.jpeg)
+
+![Beach team games setup, Patong](/images/IMG_0821.jpeg)
